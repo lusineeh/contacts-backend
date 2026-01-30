@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "user_1769791130114",
+      "username": "luce",
+      "passwordHash": "$2b$10$Ly.vnzUTp2c5X2hBRUJXzOM9EqQQ7Vas1HqiFwYeVZZJ5Cu7U.4m6"
+    },
+    {
+      "id": "user_1769792158179",
+      "username": "other",
+      "passwordHash": "$2b$10$SzN/h2Mz4q25y6BYDTEhDO87UbeobTmnnvdbtBen05OcT0H5RLtp6"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "contact_1769791652540",
+      "ownerId": "user_1769791130114",
+      "name": "John Doe (edited)",
+      "email": "john@example.com",
+      "phone": "+37411111111"
+    }
+  ]
+}
